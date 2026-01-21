@@ -1,4 +1,4 @@
-**#Secure/Insecure File Transfer Project#**
+#**Secure/Insecure File Transfer Project**
 
 To use secure Transfer generate a key by running the generate_key file at Secure/generate_key
 Then run reciever 
